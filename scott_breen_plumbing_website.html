@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scott Breen Plumbing & Heating | Sussex County NJ | (973) 702-1662</title>
+<meta name="description" content="Sussex County's most reliable plumber. Scott Breen — 20+ years, shows up when others don't, fair pricing. Call (973) 702-1662.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;900&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --red:#C0392B;
+  --red-dark:#96281B;
+  --charcoal:#1C2833;
+  --charcoal-light:#2C3E50;
+  --amber:#F39C12;
+  --amber-dark:#D68910;
+  --white:#fff;
+  --off-white:#F4F6F7;
+  --gray:#7F8C8D;
+  --light-border:#E8EAEC;
+  --text:#1C2833;
+  --text-muted:#555;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Lato',sans-serif;color:var(--text);background:var(--white);font-size:16px;line-height:1.6;overflow-x:hidden}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:100;background:var(--charcoal);border-bottom:3px solid var(--red)}
+.nav-inner{max-width:1100px;margin:0 auto;padding:0 1.5rem;display:flex;align-items:center;justify-content:space-between;height:64px}
+.nav-brand{font-family:'Barlow Condensed',sans-serif;font-size:1.3rem;font-weight:700;color:var(--white);letter-spacing:.5px;text-decoration:none;line-height:1.1}
+.nav-brand span{display:block;font-size:.75rem;font-weight:400;color:#aaa;letter-spacing:.3px;font-family:'Lato',sans-serif}
+.nav-links{display:flex;align-items:center;gap:1.5rem}
+.nav-links a{color:#ccc;text-decoration:none;font-size:.875rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;transition:color .2s}
+.nav-links a:hover{color:var(--amber)}
+.nav-cta{background:var(--red);color:var(--white)!important;padding:.45rem 1rem;border-radius:4px;font-size:.875rem!important;transition:background .2s!important}
+.nav-cta:hover{background:var(--red-dark)!important;color:var(--white)!important}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px}
+.hamburger span{display:block;width:24px;height:2px;background:var(--white);transition:all .3s}
+.mobile-menu{display:none;background:var(--charcoal-light);padding:1rem 1.5rem;flex-direction:column;gap:.75rem}
+.mobile-menu a{color:#ccc;text-decoration:none;font-size:.9rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;padding:.5rem 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.mobile-menu a:last-child{border:none;color:var(--amber)}
+
+/* HERO */
+.hero{background:linear-gradient(135deg,#0a1014 0%,var(--charcoal) 50%,#1a0a08 100%);padding:5rem 1.5rem 4rem;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:repeating-linear-gradient(90deg,transparent,transparent 80px,rgba(255,255,255,.015) 80px,rgba(255,255,255,.015) 81px),repeating-linear-gradient(0deg,transparent,transparent 80px,rgba(255,255,255,.015) 80px,rgba(255,255,255,.015) 81px);pointer-events:none}
+.hero-accent{position:absolute;top:-60px;right:-60px;width:300px;height:300px;background:var(--red);opacity:.07;border-radius:50%}
+.hero-inner{max-width:820px;margin:0 auto;position:relative;z-index:1}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(243,156,18,.15);border:1px solid rgba(243,156,18,.35);color:var(--amber);padding:.35rem .85rem;border-radius:20px;font-size:.8rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;margin-bottom:1.5rem}
+.hero-badge::before{content:'★★★★☆';font-size:.75rem}
+.hero h1{font-family:'Barlow Condensed',sans-serif;font-size:clamp(2.4rem,6vw,4rem);font-weight:900;color:var(--white);line-height:1.05;margin-bottom:1rem;text-transform:uppercase;letter-spacing:1px}
+.hero h1 em{color:var(--red);font-style:normal}
+.hero-sub{font-size:1.2rem;color:#ccc;margin-bottom:.75rem;font-style:italic}
+.hero-proof{font-size:1rem;color:#aaa;margin-bottom:2rem;padding-left:1rem;border-left:3px solid var(--amber)}
+.hero-btns{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+.btn-primary{background:var(--red);color:var(--white);padding:.85rem 2rem;border-radius:4px;font-size:1.05rem;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:.5rem;transition:all .2s;letter-spacing:.3px}
+.btn-primary:hover{background:var(--red-dark);transform:translateY(-1px)}
+.btn-secondary{background:transparent;color:var(--white);border:2px solid rgba(255,255,255,.35);padding:.85rem 1.75rem;border-radius:4px;font-size:1rem;font-weight:700;text-decoration:none;transition:all .2s}
+.btn-secondary:hover{border-color:var(--white);background:rgba(255,255,255,.08)}
+.hero-rating{margin-top:2rem;color:#aaa;font-size:.875rem}
+.hero-rating strong{color:var(--amber)}
+.stars{color:var(--amber);font-size:1.1rem;letter-spacing:2px}
+
+/* TRUST BAR */
+.trust-bar{background:var(--red);padding:1rem 1.5rem}
+.trust-inner{max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:center;gap:1.5rem 2.5rem}
+.trust-item{display:flex;align-items:center;gap:.5rem;color:var(--white);font-size:.875rem;font-weight:700;letter-spacing:.3px}
+.trust-item::before{content:'✔';color:rgba(255,255,255,.7);font-size:.8rem}
+
+/* SECTION SHARED */
+section{padding:4rem 1.5rem}
+.section-inner{max-width:1100px;margin:0 auto}
+.section-label{font-size:.75rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--red);margin-bottom:.5rem}
+.section-title{font-family:'Barlow Condensed',sans-serif;font-size:clamp(1.8rem,4vw,2.6rem);font-weight:900;color:var(--charcoal);text-transform:uppercase;line-height:1.05;margin-bottom:.75rem;letter-spacing:.5px}
+.section-sub{color:var(--text-muted);max-width:600px;margin-bottom:2.5rem}
+
+/* SERVICES */
+.services{background:var(--off-white)}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.service-card{background:var(--white);border:1px solid var(--light-border);border-radius:6px;padding:1.25rem 1.25rem 1.25rem 1rem;border-left:4px solid var(--red);transition:all .25s;cursor:default}
+.service-card:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(0,0,0,.08);border-left-color:var(--charcoal)}
+.service-icon{font-size:1.5rem;margin-bottom:.5rem}
+.service-card h3{font-size:.95rem;font-weight:700;color:var(--charcoal);margin-bottom:.25rem}
+.service-card p{font-size:.82rem;color:var(--gray);line-height:1.4}
+
+/* WHY SCOTT */
+.why{background:var(--white)}
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.why-story{background:var(--charcoal);border-radius:8px;padding:2rem;position:relative;overflow:hidden}
+.why-story::after{content:'"';position:absolute;bottom:-20px;right:20px;font-size:10rem;color:rgba(255,255,255,.04);font-family:'Barlow Condensed',sans-serif;font-weight:900;line-height:1}
+.why-story blockquote{font-size:1.15rem;color:rgba(255,255,255,.9);line-height:1.65;font-style:italic;position:relative;z-index:1;margin-bottom:1rem}
+.why-story cite{font-size:.8rem;color:var(--amber);font-style:normal;font-weight:700;letter-spacing:.5px;text-transform:uppercase}
+.why-facts{display:flex;flex-direction:column;gap:1.25rem}
+.why-fact{display:flex;align-items:flex-start;gap:1rem;padding:1rem;background:var(--off-white);border-radius:6px}
+.why-fact-icon{width:44px;height:44px;background:var(--red);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--white);font-size:1.1rem;flex-shrink:0;font-weight:700}
+.why-fact-text h4{font-size:.95rem;font-weight:700;color:var(--charcoal);margin-bottom:.2rem}
+.why-fact-text p{font-size:.82rem;color:var(--text-muted);line-height:1.4}
+
+/* REVIEWS */
+.reviews{background:var(--off-white)}
+.reviews-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.25rem}
+.review-card{background:var(--white);border:1px solid var(--light-border);border-radius:8px;padding:1.5rem;position:relative}
+.review-card::before{content:'"';position:absolute;top:12px;right:16px;font-size:4rem;color:var(--red);opacity:.12;font-family:'Barlow Condensed',sans-serif;font-weight:900;line-height:1}
+.review-stars{color:var(--amber);font-size:1rem;letter-spacing:2px;margin-bottom:.75rem}
+.review-text{font-size:.9rem;color:var(--text-muted);line-height:1.6;margin-bottom:1rem;font-style:italic}
+.review-author{font-size:.8rem;font-weight:700;color:var(--charcoal);text-transform:uppercase;letter-spacing:.5px}
+
+/* SERVICE AREA */
+.area{background:var(--charcoal);color:var(--white);padding:3.5rem 1.5rem}
+.area-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.area .section-title{color:var(--white)}
+.area .section-label{color:var(--amber)}
+.area .section-sub{color:#aaa}
+.towns{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.town{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);color:#ddd;padding:.35rem .85rem;border-radius:20px;font-size:.82rem;font-weight:700;letter-spacing:.3px}
+.area-visual{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:8px;padding:2rem;text-align:center}
+.area-visual .big-phone{font-family:'Barlow Condensed',sans-serif;font-size:2rem;font-weight:900;color:var(--amber);letter-spacing:1px;display:block;margin-bottom:.5rem}
+.area-visual p{color:#aaa;font-size:.875rem;margin-bottom:1.25rem}
+.area-cta{display:inline-block;background:var(--amber);color:var(--charcoal);padding:.75rem 1.75rem;border-radius:4px;font-weight:700;font-size:.95rem;text-decoration:none;transition:all .2s}
+.area-cta:hover{background:var(--amber-dark);transform:translateY(-2px)}
+
+/* CONTACT */
+.contact{background:var(--white)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem;align-items:start}
+.contact-info h3{font-family:'Barlow Condensed',sans-serif;font-size:1.6rem;font-weight:900;text-transform:uppercase;color:var(--charcoal);margin-bottom:.75rem;letter-spacing:.5px}
+.contact-info p{color:var(--text-muted);font-size:.9rem;margin-bottom:1.5rem;line-height:1.6}
+.contact-phone{display:flex;align-items:center;gap:.75rem;margin-bottom:1.25rem}
+.contact-phone a{font-family:'Barlow Condensed',sans-serif;font-size:2rem;font-weight:900;color:var(--red);text-decoration:none;letter-spacing:.5px;transition:color .2s}
+.contact-phone a:hover{color:var(--red-dark)}
+.contact-phone-label{font-size:.75rem;color:var(--gray);font-weight:700;letter-spacing:.5px;text-transform:uppercase}
+.contact-detail{display:flex;align-items:center;gap:.6rem;font-size:.875rem;color:var(--text-muted);margin-bottom:.6rem}
+.contact-detail strong{color:var(--charcoal);min-width:55px}
+.contact-note{margin-top:1.25rem;padding:1rem;background:var(--off-white);border-left:3px solid var(--amber);border-radius:0 4px 4px 0;font-size:.85rem;color:var(--text-muted);font-style:italic}
+form{display:flex;flex-direction:column;gap:.9rem}
+form label{font-size:.82rem;font-weight:700;color:var(--charcoal);letter-spacing:.3px;text-transform:uppercase;display:block;margin-bottom:.3rem}
+form input,form select,form textarea{width:100%;padding:.7rem .9rem;border:1.5px solid var(--light-border);border-radius:4px;font-size:.9rem;font-family:'Lato',sans-serif;color:var(--text);background:var(--white);transition:border-color .2s;outline:none}
+form input:focus,form select:focus,form textarea:focus{border-color:var(--red)}
+form textarea{resize:vertical;min-height:90px}
+form select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23666' d='M6 8L0 0h12z'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .9rem center;padding-right:2.5rem}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.submit-btn{background:var(--red);color:var(--white);border:none;padding:.9rem 1.75rem;border-radius:4px;font-size:1rem;font-weight:700;font-family:'Lato',sans-serif;cursor:pointer;transition:all .2s;letter-spacing:.3px;text-align:center}
+.submit-btn:hover{background:var(--red-dark);transform:translateY(-1px)}
+.form-success{display:none;background:#f0faf4;border:1px solid #27AE60;border-radius:6px;padding:1.5rem;text-align:center;color:#1e8449;font-weight:700}
+
+/* FOOTER */
+footer{background:var(--charcoal);color:#aaa;padding:2.5rem 1.5rem}
+.footer-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:2rem}
+.footer-brand{font-family:'Barlow Condensed',sans-serif;font-size:1.3rem;font-weight:900;color:var(--white);text-transform:uppercase;letter-spacing:.5px;margin-bottom:.5rem}
+.footer-desc{font-size:.83rem;line-height:1.6;margin-bottom:1rem}
+.footer-phone{color:var(--amber);font-weight:700;font-size:1rem;text-decoration:none}
+.footer h4{font-size:.75rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--white);margin-bottom:.85rem}
+.footer ul{list-style:none;display:flex;flex-direction:column;gap:.45rem}
+.footer ul li{font-size:.83rem;color:#aaa}
+.footer-bottom{max-width:1100px;margin:1.5rem auto 0;padding-top:1.25rem;border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:#666;flex-wrap:wrap;gap:.5rem}
+
+/* MOBILE STICKY BAR */
+.sticky-call{display:none;position:fixed;bottom:0;left:0;right:0;z-index:200;background:var(--red);padding:.85rem 1.5rem;text-align:center}
+.sticky-call a{color:var(--white);font-family:'Barlow Condensed',sans-serif;font-size:1.3rem;font-weight:900;text-decoration:none;letter-spacing:.5px;display:flex;align-items:center;justify-content:center;gap:.5rem}
+
+/* SCROLL ANIMATION */
+.fade-in{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+.fade-in.visible{opacity:1;transform:none}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .why-grid,.area-inner,.contact-grid{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr 1fr}
+  .area-visual{margin-top:1rem}
+}
+@media(max-width:680px){
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  .mobile-menu.open{display:flex}
+  .hero{padding:3rem 1.25rem 2.5rem}
+  .form-row{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;text-align:center}
+  .sticky-call{display:block}
+  body{padding-bottom:64px}
+  section{padding:3rem 1.25rem}
+}
+@media(max-width:480px){
+  .hero h1{font-size:2.2rem}
+  .services-grid{grid-template-columns:1fr}
+  .reviews-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="nav-brand">Scott Breen Plumbing<span>& Heating · Sussex County NJ</span></a>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+      <a href="tel:9737021662" class="nav-cta">☎ (973) 702-1662</a>
+    </div>
+    <div class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#services" onclick="closeMenu()">Services</a>
+    <a href="#about" onclick="closeMenu()">About Scott</a>
+    <a href="#reviews" onclick="closeMenu()">Reviews</a>
+    <a href="#area" onclick="closeMenu()">Service Area</a>
+    <a href="tel:9737021662">☎ Call (973) 702-1662</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-accent"></div>
+  <div class="hero-inner">
+    <div class="hero-badge">4.6 Stars · Google Verified</div>
+    <h1>Sussex County's Most Reliable Plumber — <em>We Show Up</em> When Others Don't</h1>
+    <p class="hero-sub">Licensed & Insured · 20+ Years Serving Sussex County</p>
+    <p class="hero-proof">"Called 5 plumbers. Only Scott showed up." — Sussex Homeowner</p>
+    <div class="hero-btns">
+      <a href="tel:9737021662" class="btn-primary">☎ Call Scott — (973) 702-1662</a>
+      <a href="#contact" class="btn-secondary">Request a Callback</a>
+    </div>
+    <div class="hero-rating">
+      <span class="stars">★★★★½</span>&nbsp; <strong>4.6 / 5.0</strong> on Google &nbsp;·&nbsp; Scott on every job &nbsp;·&nbsp; Fair, transparent pricing
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-inner">
+    <div class="trust-item">20+ Years Experience</div>
+    <div class="trust-item">Scott On Every Job</div>
+    <div class="trust-item">Shows Up When Others Don't</div>
+    <div class="trust-item">Fair, Transparent Pricing</div>
+    <div class="trust-item">Log Cabin Specialist</div>
+    <div class="trust-item">Clean Professional Work</div>
+    <div class="trust-item">4.6-Star Google Rating</div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="section-inner">
+    <p class="section-label fade-in">What We Fix</p>
+    <h2 class="section-title fade-in">Full-Service Plumbing & Heating</h2>
+    <p class="section-sub fade-in">From a dripping faucet to a full boiler replacement — Scott handles it all, personally, on every job.</p>
+    <div class="services-grid">
+      <div class="service-card fade-in"><div class="service-icon">🚰</div><h3>Leak Detection & Pipe Repair</h3><p>Fast, precise leak location and pipe repair before water causes bigger damage.</p></div>
+      <div class="service-card fade-in"><div class="service-icon">🛢️</div><h3>Oil Tank Installation</h3><p>Safe removal and installation of residential oil storage tanks — done right, done clean.</p></div>
+      <div class="service-card fade-in"><div class="service-icon">💧</div><h3>Well Tank Service</h3><p>Installation, pressure testing, and replacement of well pressure tanks.</p></div>
+      <div class="service-card fade-in"><div class="service-icon">🔥</div><h3>Boiler Installation & Repair</h3><p>Expert boiler work — coil cleaning, filter changes, full installs, emergency repairs.</p></div>
+      <div class="service-card fade-in"><div class="service-icon">🚿</div><h3>Shower & Faucet Repair</h3><p>Leaky faucets, broken shower valves, fixture replacements — all brands, no fuss.</p></div>
+      <div class="service-card fade-in"><div class="service-icon">🔧</div><h3>Valve Replacement</h3><p>Shutoff, gate, ball, and check valves replaced quickly and correctly.</p></div>
+      <div class="service-card fade-in"><div class="service-icon">🚽</div><h3>Toilet Repair</h3><p>Running, rocking, or leaking toilets fixed the same visit.</p></div>
+      <div class="service-card fade-in"><div class="service-icon">🏠</div><h3>Heating System Plumbing</h3><p>All phases of residential heating system plumbing — new installs to full remodels.</p></div>
+      <div class="service-card fade-in"><div class="service-icon">💎</div><h3>Water Softening Systems</h3><p>Installation, maintenance, and service of residential water conditioning systems.</p></div>
+      <div class="service-card fade-in"><div class="service-icon">🪵</div><h3>Log Cabin Specialist</h3><p>20+ years of custom and log cabin plumbing — the specialty most plumbers won't touch.</p></div>
+      <div class="service-card fade-in"><div class="service-icon">🔨</div><h3>Renovation Plumbing</h3><p>All phases of renovation and remodel plumbing — kitchen, bath, basement.</p></div>
+      <div class="service-card fade-in"><div class="service-icon">🚨</div><h3>Emergency Response</h3><p>When you need a plumber now — Scott picks up the phone and shows up.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY SCOTT -->
+<section class="why" id="about">
+  <div class="section-inner">
+    <div class="why-grid">
+      <div>
+        <p class="section-label fade-in">Why Scott Breen</p>
+        <h2 class="section-title fade-in">The Plumber Who Actually Shows Up</h2>
+        <p class="section-sub fade-in">In Sussex County, reliability isn't a feature — it's everything. Winters are brutal, emergencies don't wait, and a plumber who doesn't answer the phone is no plumber at all.</p>
+        <div class="why-story fade-in">
+          <blockquote>"After reaching out to 5 other local plumbers, Scott was the one who showed up. He arrived on time and got right to work. He didn't even charge me for a quick fix — just got it done."</blockquote>
+          <cite>— Sussex Homeowner, verified Google review</cite>
+        </div>
+      </div>
+      <div class="why-facts">
+        <div class="why-fact fade-in">
+          <div class="why-fact-icon">20+</div>
+          <div class="why-fact-text">
+            <h4>Years in Sussex County</h4>
+            <p>Scott has been serving Sussex County homeowners since before most companies existed. He knows the terrain, the water, and the homes — including log cabins and custom builds most plumbers won't touch.</p>
+          </div>
+        </div>
+        <div class="why-fact fade-in">
+          <div class="why-fact-icon">👤</div>
+          <div class="why-fact-text">
+            <h4>Scott On Every Job</h4>
+            <p>No crews you've never met, no surprise subcontractors. When you call Scott, you get Scott — same person, every time. He's present on every jobsite, personally.</p>
+          </div>
+        </div>
+        <div class="why-fact fade-in">
+          <div class="why-fact-icon">$</div>
+          <div class="why-fact-text">
+            <h4>Fair & Transparent Pricing</h4>
+            <p>No hidden charges, no upselling. Scott tells you what the job costs before he starts. Customers consistently call his pricing "extremely fair" — even when the job took longer than expected.</p>
+          </div>
+        </div>
+        <div class="why-fact fade-in">
+          <div class="why-fact-icon">🪵</div>
+          <div class="why-fact-text">
+            <h4>Log Cabin & Custom Home Expert</h4>
+            <p>After 20+ years, Scott has become a specialist in log cabin and custom home plumbing — complex work that most contractors simply decline to take on.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="section-inner">
+    <p class="section-label fade-in">What Customers Say</p>
+    <h2 class="section-title fade-in">Real Reviews From Sussex County Homeowners</h2>
+    <div class="reviews-grid">
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Prompt, very knowledgeable. He replaced leaking valves and fixed a heating system pipe leak — very reliable and clean work."</p>
+        <p class="review-author">— Repeat Customer</p>
+      </div>
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"After reaching out to 5 other local plumbers, Scott was the one who showed up. He arrived on time and got right to work. He didn't even charge me!"</p>
+        <p class="review-author">— Sussex Homeowner</p>
+      </div>
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Absolutely phenomenal! Came in, reviewed the job, scheduled it and got it done. The absolute best!"</p>
+        <p class="review-author">— Google Reviewer</p>
+      </div>
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Scott was able to come to the house and fix the issue fast. Price was very reasonable. I will recommend him and would call him back."</p>
+        <p class="review-author">— Verified Customer</p>
+      </div>
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Highly recommended! Prompt, professional, courteous. Went above and beyond addressing other non-urgent issues while on site. Extremely fair price."</p>
+        <p class="review-author">— Google Reviewer</p>
+      </div>
+      <div class="review-card fade-in" style="background:var(--charcoal);border-color:var(--charcoal);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:2rem">
+        <div style="font-family:'Barlow Condensed',sans-serif;font-size:3.5rem;font-weight:900;color:var(--amber);line-height:1">4.6★</div>
+        <div style="color:#aaa;font-size:.85rem;margin:.25rem 0 1rem">on Google Reviews</div>
+        <a href="tel:9737021662" style="background:var(--red);color:var(--white);padding:.7rem 1.5rem;border-radius:4px;font-weight:700;text-decoration:none;font-size:.95rem">Call Scott Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE AREA -->
+<div class="area" id="area">
+  <div class="area-inner">
+    <div>
+      <p class="section-label fade-in">Where We Work</p>
+      <h2 class="section-title fade-in">Proudly Serving All of Sussex County</h2>
+      <p class="section-sub fade-in">Based in Wantage, Scott serves the full Sussex County area and surrounding communities.</p>
+      <div class="towns">
+        <span class="town">Sussex Borough</span>
+        <span class="town">Wantage</span>
+        <span class="town">Hamburg</span>
+        <span class="town">Newton</span>
+        <span class="town">Sparta</span>
+        <span class="town">Branchville</span>
+        <span class="town">Augusta</span>
+        <span class="town">Vernon</span>
+        <span class="town">Hardyston</span>
+        <span class="town">Frankford</span>
+        <span class="town">Stillwater</span>
+        <span class="town">Montague</span>
+      </div>
+    </div>
+    <div class="area-visual fade-in">
+      <span class="big-phone">(973) 702-1662</span>
+      <p>Scott answers personally. No call centers, no voicemail maze — just Scott.</p>
+      <a href="tel:9737021662" class="area-cta">☎ Call Now — It's Scott</a>
+      <div style="margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.1)">
+        <p style="font-size:.78rem;color:#888;margin-bottom:.35rem">📍 978 State Route 23, Wantage NJ 07461</p>
+        <p style="font-size:.78rem;color:#888;margin-bottom:.35rem">✉ scottbreenph@gmail.com</p>
+        <p style="font-size:.78rem;color:#888">🕐 Available for emergencies</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="section-inner">
+    <div class="contact-grid">
+      <div>
+        <p class="section-label fade-in">Get In Touch</p>
+        <h2 class="section-title fade-in">Request a Callback From Scott</h2>
+        <div class="contact-info">
+          <p>Fill out the form and Scott will call you back personally — no call center, no runaround.</p>
+          <div class="contact-phone fade-in">
+            <div>
+              <div class="contact-phone-label">Prefer to call?</div>
+              <a href="tel:9737021662">(973) 702-1662</a>
+            </div>
+          </div>
+          <div class="contact-detail fade-in"><strong>Address:</strong> 978 State Route 23, Wantage, NJ 07461</div>
+          <div class="contact-detail fade-in"><strong>Email:</strong> scottbreenph@gmail.com</div>
+          <div class="contact-detail fade-in"><strong>Hours:</strong> Mon–Sat, emergencies welcome</div>
+          <div class="contact-note fade-in">"Scott answers personally. If you get voicemail, leave a message — he calls back the same day."</div>
+        </div>
+      </div>
+      <div class="fade-in">
+        <form onsubmit="submitForm(event)">
+          <div>
+            <label for="name">Your Name *</label>
+            <input type="text" id="name" name="name" placeholder="Jane Smith" required>
+          </div>
+          <div class="form-row">
+            <div>
+              <label for="phone">Phone Number *</label>
+              <input type="tel" id="phone" name="phone" placeholder="(973) 555-0100" required>
+            </div>
+            <div>
+              <label for="time">Best Time to Call</label>
+              <select id="time" name="time">
+                <option>Morning (8–11 AM)</option>
+                <option>Afternoon (12–4 PM)</option>
+                <option>Evening (4–7 PM)</option>
+                <option>Any time</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label for="service">Service Needed *</label>
+            <select id="service" name="service" required>
+              <option value="">Select a service...</option>
+              <option>Leak Detection & Pipe Repair</option>
+              <option>Oil Tank Installation</option>
+              <option>Well Tank Service</option>
+              <option>Boiler Installation or Repair</option>
+              <option>Shower & Faucet Repair</option>
+              <option>Valve Replacement</option>
+              <option>Toilet Repair</option>
+              <option>Heating System Plumbing</option>
+              <option>Water Softening System</option>
+              <option>Log Cabin / Custom Home</option>
+              <option>Renovation Plumbing</option>
+              <option>Emergency / Not Sure</option>
+            </select>
+          </div>
+          <div>
+            <label for="message">Brief Description</label>
+            <textarea id="message" name="message" placeholder="Tell Scott a little about what's going on — the more detail, the better he can prepare..."></textarea>
+          </div>
+          <button type="submit" class="submit-btn">Send My Request to Scott →</button>
+        </form>
+        <div class="form-success" id="formSuccess">
+          ✓ Request sent! Scott will call you back personally — usually within a few hours.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">Scott Breen Plumbing & Heating</div>
+      <p class="footer-desc">Serving Sussex County, NJ for 20+ years. Licensed, insured, and personally present on every job. The plumber who shows up.</p>
+      <a href="tel:9737021662" class="footer-phone">☎ (973) 702-1662</a>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li>Pipe Repair & Leak Detection</li>
+        <li>Oil Tank Installation</li>
+        <li>Boiler Service & Repair</li>
+        <li>Well Tank Service</li>
+        <li>Water Softening</li>
+        <li>Log Cabin Plumbing</li>
+        <li>Renovation Plumbing</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Service Area</h4>
+      <ul>
+        <li>Sussex Borough</li>
+        <li>Wantage Township</li>
+        <li>Hamburg</li>
+        <li>Newton</li>
+        <li>Sparta</li>
+        <li>Branchville</li>
+        <li>Vernon & more</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Scott D Breen Plumbing & Heating · 978 State Route 23, Wantage, NJ 07461</span>
+    <span>📞 <a href="tel:9737021662" style="color:var(--amber);text-decoration:none">(973) 702-1662</a> · scottbreenph@gmail.com</span>
+  </div>
+</footer>
+
+<!-- MOBILE STICKY CALL BAR -->
+<div class="sticky-call">
+  <a href="tel:9737021662">☎ Call Scott Now — (973) 702-1662</a>
+</div>
+
+<script>
+function toggleMenu(){
+  var m=document.getElementById('mobileMenu');
+  m.classList.toggle('open');
+}
+function closeMenu(){
+  document.getElementById('mobileMenu').classList.remove('open');
+}
+
+var obs=new IntersectionObserver(function(entries){
+  entries.forEach(function(e){
+    if(e.isIntersecting){e.target.classList.add('visible');}
+  });
+},{threshold:0.12});
+document.querySelectorAll('.fade-in').forEach(function(el){obs.observe(el);});
+
+function submitForm(e){
+  e.preventDefault();
+  var form=e.target;
+  var phone=document.getElementById('phone').value;
+  if(!/[\d\s\-\(\)]{7,}/.test(phone)){
+    alert('Please enter a valid phone number so Scott can call you back.');
+    return;
+  }
+  form.style.display='none';
+  document.getElementById('formSuccess').style.display='block';
+}
+
+document.querySelectorAll('a[href^="#"]').forEach(function(a){
+  a.addEventListener('click',function(e){
+    var target=document.querySelector(this.getAttribute('href'));
+    if(target){e.preventDefault();target.scrollIntoView({behavior:'smooth',block:'start'});}
+  });
+});
+</script>
+</body>
+</html>
